@@ -15,4 +15,5 @@ English
 - [ChangeLog](https://github.com/Zuntan03/EasyWan22/wiki/ChangeLog)
 - UI Reference
 	- [ImageInput](https://github.com/Zuntan03/EasyWan22/wiki/UI-ImageInput)
+	- [VideoOutput](https://github.com/Zuntan03/EasyWan22/wiki/UI-VideoOutput)
 	- [Prompt](https://github.com/Zuntan03/EasyWan22/wiki/UI-Prompt)
