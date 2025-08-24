@@ -55,7 +55,8 @@ While there are minor discrepancies, the average quality improves, so it's recom
 
 ## AddLabel
 
-Can display text strings at the top and bottom of the video. Japanese text is supported.
+Can display text strings at the top and bottom of the video. Japanese text is supported.  
+When `AddLabelPreview` is enabled, the video is changed to only 2 frames, allowing you to quickly check the label display results.
 
 ## AppendVideo
 
