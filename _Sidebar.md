@@ -10,6 +10,8 @@
 	- [プロンプト](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88)
 	- [プリセット](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88)
 	- [モデル](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%A2%E3%83%87%E3%83%AB)
+	- 
+	- 
 
 English
 
@@ -23,4 +25,5 @@ English
 	- [Prompt](https://github.com/Zuntan03/EasyWan22/wiki/UI-Prompt)
 	- [Preset](https://github.com/Zuntan03/EasyWan22/wiki/UI-Preset)
 	- [Model](https://github.com/Zuntan03/EasyWan22/wiki/UI-Model)
-
+	- [PostProcess](https://github.com/Zuntan03/EasyWan22/wiki/UI-PostProcess)
+	- [Mosaic](https://github.com/Zuntan03/EasyWan22/wiki/UI-Mosaic)
