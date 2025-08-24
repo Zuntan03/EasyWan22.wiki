@@ -4,6 +4,7 @@
 - [よくある質問と回答](https://github.com/Zuntan03/EasyWan22/wiki/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%81%A8%E5%9B%9E%E7%AD%94)
 - [更新履歴](https://github.com/Zuntan03/EasyWan22/wiki/%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4)
 - UI リファレンス
+	- [UI 画像入力](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E7%94%BB%E5%83%8F%E5%85%A5%E5%8A%9B)
 	- [UI プロンプト](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88)
 
 English
@@ -12,4 +13,5 @@ English
 - [FAQ](https://github.com/Zuntan03/EasyWan22/wiki/FAQ)
 - [ChangeLog](https://github.com/Zuntan03/EasyWan22/wiki/ChangeLog)
 - UI Reference
+	- [UI ImageInput](https://github.com/Zuntan03/EasyWan22/wiki/UI-ImageInput)
 	- [UI Prompt](https://github.com/Zuntan03/EasyWan22/wiki/UI-Prompt)
