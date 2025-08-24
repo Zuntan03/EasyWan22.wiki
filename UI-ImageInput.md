@@ -12,7 +12,7 @@
 ## EndImage
 
 - Enable `UseEndImage` to load the ending image for the video.
-    - In the current `FastMix`, this is a heavier process.
+    - In the current `FastMix`, this is a heavier process to ensure quality.
 
 ## LoadImageFrom
 

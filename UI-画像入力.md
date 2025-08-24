@@ -12,7 +12,7 @@
 ## EndImage
 
 - `UseEndImage` を有効にして、動画の終了画像を読み込みます。  
-	- 現状の `FastMix` では重めの処理になっています。
+	- 現状の `FastMix` では品質確保のために重めの処理になっています。
 
 ## LoadImageFrom
 
