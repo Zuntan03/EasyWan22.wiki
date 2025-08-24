@@ -2,7 +2,7 @@
 
 ## StartImage
 
-Loads the starting image for the video.
+- Loads the starting image for the video.
 
 ## SwapStartEnd
 
@@ -21,4 +21,11 @@ Loads the starting image for the video.
         - Absolute paths are supported. Using `/` as a separator is recommended for stability.
     - Set `FileIndex` to `randomize` to load images randomly from the folder.
     - Set `FileIndex` to `0` and `increment` to load images sequentially from the beginning of the folder.
+
+# FAQ
+
+## How to generate a video that goes back in time
+
+- Set `StartImage` and enable `SwapStartEnd` for generation.
+    - Do not set `EndImage`.
 
