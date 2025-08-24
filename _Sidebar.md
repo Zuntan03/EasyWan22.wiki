@@ -10,8 +10,8 @@
 	- [プロンプト](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88)
 	- [プリセット](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88)
 	- [モデル](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%A2%E3%83%87%E3%83%AB)
-	- 
-	- 
+	- [後処理](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E5%BE%8C%E5%87%A6%E7%90%86)
+	- [モザイク](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%A2%E3%82%B6%E3%82%A4%E3%82%AF)
 
 English
 
