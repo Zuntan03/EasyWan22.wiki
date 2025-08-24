@@ -12,3 +12,4 @@ English
 - [FAQ](https://github.com/Zuntan03/EasyWan22/wiki/FAQ)
 - [ChangeLog](https://github.com/Zuntan03/EasyWan22/wiki/ChangeLog)
 - UI Reference
+	- [Prompt](https://github.com/Zuntan03/EasyWan22/wiki/%E2%80%90UI%E2%80%90Prompt)
