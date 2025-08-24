@@ -1,4 +1,4 @@
-<!-- Translated from `UI プロンプト.md`; keep this file in sync with the Japanese original. -->
+<!-- Translated from `UI-プロンプト.md`; keep this file in sync with the Japanese original. -->
 
 ## Seed
 
