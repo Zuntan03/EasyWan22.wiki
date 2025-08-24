@@ -8,6 +8,7 @@
 	- [動画出力](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E5%8B%95%E7%94%BB%E5%87%BA%E5%8A%9B)
 	- [保存](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E4%BF%9D%E5%AD%98)
 	- [プロンプト](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88)
+	- [プリセット](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%97%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88)
 	- [モデル](https://github.com/Zuntan03/EasyWan22/wiki/UI-%E3%83%A2%E3%83%87%E3%83%AB)
 
 English
@@ -20,5 +21,6 @@ English
 	- [VideoOutput](https://github.com/Zuntan03/EasyWan22/wiki/UI-VideoOutput)
 	- [Save](https://github.com/Zuntan03/EasyWan22/wiki/UI-Save)
 	- [Prompt](https://github.com/Zuntan03/EasyWan22/wiki/UI-Prompt)
+	- [Preset](https://github.com/Zuntan03/EasyWan22/wiki/UI-Preset)
 	- [Model](https://github.com/Zuntan03/EasyWan22/wiki/UI-Model)
 
