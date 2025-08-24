@@ -7,13 +7,12 @@
 ## SelectModel
 
 EasyWan22 標準の `FastMix` モデルとベースモデルを切り替えられます。  
-ベースモデルは `CFG` が `1` 固定でない設定のため、隣の `TextEncoder` で `Nag` 以外を選ぶ必要があります。
 
 ## TextEncoder
 
 - `Kijai`: 安定して利用できます。
 - `Nag`: `Cfg 1` の高速生成でもネガティブプロンプトを利用できます。  
-	- が、良くも悪くも他の TextEncoder と異なる結果になってしまいます。
+	- 利用中は `CFG` が `1` である必要があり、良くも悪くも他の TextEncoder と異なる結果になってしまいます。
 - `Native`: `fp8_scaled` で `Kijai` よりも高精度ですが、VRAM まわりのトラブルが起きがちです。  
 	- VRAM に余裕を持たせて利用してください。
 
@@ -51,7 +50,7 @@ EasyWan22 標準の `FastMix` モデルとベースモデルを切り替えら�
 
 ## FastMix でなくベースモデルを利用したい
 
-`Model` の `SelectModel` で `Base` を選択し、隣の `TextEncoder` で `Kijai` を選択すると利用できます。  
+`Model` の `SelectModel` で `Base` を選択すると利用できます。  
 左下の `Base-Sampler` サブグラフで、より詳細な設定も可能です。
 
 手元ではパラメータ調整を詰めきれておらず、EndImage との相性を改善できていません。  
