@@ -9,6 +9,7 @@ Regardless of these settings, when a video is generated, the pre-processed `Gene
     - Saves the last frame of the video.
         - Can be used as the starting image for generating a continuation video.
         - If `SwapStartEnd` is enabled, it becomes the starting image.
+        - By comparing the final frame image, you can easily check whether the same video has been generated.
 - `SaveWebp`: `Asset.webp`
     - Saves some post-processed videos as Webp for use as material for further post-processing.
         - For example, after applying `Refiner` to a video, you can mosaic or concatenate videos, and finally load the resulting `Asset.webp` in `PostProcessSource` for upscaling or frame interpolation.
