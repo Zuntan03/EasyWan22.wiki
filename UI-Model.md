@@ -1,8 +1,13 @@
 <!-- UI-モデル.md を英訳して UI-Model.md を更新します。 -->
+<!-- UI-Model.md is an English translation of UI-モデル.md -->
 
 ## EnhanceMotion
 
 Improves animation speed. For FastMix.
+
+## Boost1stStep
+
+Enhances motion. For FastMix.
 
 ## SelectModel
 

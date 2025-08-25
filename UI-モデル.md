@@ -4,6 +4,10 @@
 
 アニメーションのスピードを向上します。FastMix 用。  
 
+## Boost1stStep
+
+動きを強化します。FastMix 用。  
+
 ## SelectModel
 
 EasyWan22 標準の `FastMix` モデルとベースモデルを切り替えられます。  
