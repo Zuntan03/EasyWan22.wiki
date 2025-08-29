@@ -24,7 +24,7 @@
 ## RewritePrompt
 
 - `SelectPrompts` で出来上がったプロンプト全体を、ローカル動作の Qwen で書き直して差し替えます。  
-	- LoRA のトリガーワードは `PositiveInput` に記載しておくと、`RewriteInsert` で挿入できます。
+	- `Input_` 付きは `PositiveInput` と `TranslateInput` を書き直しプロンプトの前に挿入します。
 
 ## NegativePreset
 

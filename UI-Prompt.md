@@ -1,68 +1,67 @@
-<!-- Translated from `UI-プロンプト.md`; keep this file in sync with the Japanese original. -->
+<!-- UI-プロンプト.md を英訳して UI-Prompt.md を更新します。 -->
 
 ## Seed
 
-- This is the base value for randomness. If the input (image, prompt, etc.) and the `Seed` are the same, the same video will be generated.
-- Even if the input is the same, different videos will be generated if the `Seed` differs.
-- If you set `-1` in `Randomize Each Time`, a new random `Seed` is used on each run, producing different videos — this is called "seed gacha."
-    - Switching `Execute` to `Execute (Immediately)` will keep spinning the seed gacha automatically.
+- This is the base value for randomization. If the input content (image, prompt, etc.) and `Seed` are the same, the same video will be generated.  
+- Even if the input content (image, prompt, etc.) is the same, different videos will be generated if the Seed is different.  
+- Specifying `-1` with `Randomize Each Time` will generate different videos with different `Seeds` each time, which is called seed gacha.  
+	- Setting `Execute` to `Execute (Immediate)` will automatically keep rolling the seed gacha continuously.
 
 ## SelectPrompts
 
-Translates or extends the sentence entered in `TranslateInput`.
+Translates text entered in `TranslateInput` or extends prompts.
 
-- `TranslateInput`: Adds the original (pre-translation) text to the prompt.
-    - Even if local translation drops parts of a sentence, prompt extension can compensate through interpretation.
-- `LocalTranslateEn`: Locally translates Japanese input prompts into English.
-- `GoogleTranslateEn/Cn`: Uses Google Translate to translate Japanese input prompts into English/Chinese.
-- `ImageToPrompt`: Generates a prompt from the starting image. Useful when you want to reduce motion.
-- `LocalExtendEn/Cn`: Prompt extension appends to the input prompt using a locally running Qwen model.
-    - NSFW content may be sanitized/censored.
+- `TranslateInput`: Adds the original text before translation to the prompt.  
+Even if parts of the sentence are lost during local translation, prompt extension interpretation can handle it.
+- `LocalTranslateEn`: Locally translates prompts entered in Japanese to English.
+- `GoogleTranslateEn/Cn`: Translates prompts entered in Japanese to English/Chinese using Google Translate.
+- `ImageToPrompt`: Generates prompts from the starting image. Use this when you want to make motion more subdued.
+- `LocalExtendEn/Cn`: Prompt extension adds to prompts based on the input prompts using locally-running Qwen.  
+	- NSFW content may get "apologized away".
 
-Selecting multiple presets concatenates them.
-Both translation and prompt extension often work better in Chinese.
+Selecting multiple presets will concatenate them.
+Both translation and prompt extension seem to work better in Chinese.
 
 ## RewritePrompt
 
-- Rewrites the entire prompt produced by `SelectPrompts` using a locally running Qwen model, and replaces it.
-    - If you list LoRA trigger words in `PositiveInput`, you can insert them with `RewriteInsert`.
+- Rewrites and replaces the entire prompt created by `SelectPrompts` using locally-running Qwen.  
+	- Those with `Input_` insert `PositiveInput` and `TranslateInput` before the rewritten prompt.
 
 ## NegativePreset
 
-- Select presets for negative prompts in `NegativePreset`.
-    - Selecting multiple presets concatenates them.
+- You can select negative prompt presets with `NegativePreset`.  
+	- Selecting multiple presets will concatenate them.
 
 ## PositiveInput
 
-Input field for positive prompts. Japanese prompts are also supported.
-Enter prompts you want to use as-is, such as LoRA trigger words.
+This is the positive prompt input field. Japanese prompts can also be used.  
+Enter prompts that you want to use as-is, such as LoRA trigger words.
 
-- `{a|b}` randomly chooses either `a` or `b`.
-- Text after `#` is treated as a comment.
-- Loading LoRA using the `<lora:lora_name:1>` notation is not supported.
+- `{a|b}` randomly selects either `a` or `b`.
+- Text after `#` is treated as comments.
+- LoRA loading using `<lora:lora_name:1>` notation is not supported.
 
 ## TranslateInput
 
-- Input field for translation prompts.
-    - Wildcards and comments do not work in `TranslateInput`.
+- This is the prompt input field for translation.  
+	- Wildcards and comments don't work in `TranslateInput`.
 
 ## NegativePromptInput
 
-- Enter negative prompts.
-    - Can be used together with `NegativePreset`.
+- Enter negative prompts here.  
+	- Can be used together with `NegativePreset`.
 
 ## FinalPositivePrompt
 
-Review the final positive prompt that will be used.
+You can check the final positive prompt that will be used.
 
 ## FinalNegativePrompt
 
-Review the final negative prompt that will be used.
+You can check the final negative prompt that will be used.
 
 # FAQ
 
-## How to choose between `PositiveInput` and `TranslateInput`
+## How to use `PositiveInput` vs `TranslateInput`
 
-Use `PositiveInput` when you want to use the original text as-is without processing.
-Use `TranslateInput` when you want translation and/or prompt extension to be applied.
+Use `PositiveInput` when you want to use prompts as-is without processing, and use `TranslateInput` when you want them to be subject to translation or prompt extension.
 
