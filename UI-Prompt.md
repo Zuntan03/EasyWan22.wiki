@@ -11,6 +11,7 @@
 
 Translates text entered in `TranslateInput` or extends prompts.
 
+- `LoraPresetTrigger`: Disables LoRA preset trigger prompts, allowing you to rewrite them as desired.
 - `TranslateInput`: Adds the original text before translation to the prompt.  
 Even if parts of the sentence are lost during local translation, prompt extension interpretation can handle it.
 - `LocalTranslateEn`: Locally translates prompts entered in Japanese to English.
