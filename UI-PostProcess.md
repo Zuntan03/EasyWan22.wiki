@@ -26,6 +26,8 @@ The refiner enlarges the video while finishing details with `LowNoise`.
 	- Load the seed gacha hit from normal video generation with `LoadWebpVideo` in `PostProcessSource`, set `AdditionalSeed` to `increment`, and `Execute (Immediate)` to perform seed gacha for only the Refine part.
 	- **When you hit the jackpot with Refiner's seed gacha, load the Refiner's hit video with `LoadWebpVideo` and disable `Refiner` again to continue applying `Upscale` and `FrameInterpolation`.**
 
+## Detailer
+
 ## Trim
 
 `Trim(Start|End)Frames` cuts the specified number of frames from the (beginning|end).

@@ -24,6 +24,8 @@
 	- 通常の動画生成のシードガチャ当たりを `PostProcessSource` の `LoadWebpVideo` で読み込み、`AdditionalSeed` を `increment` にして `実行する（即時）` にすると、Refine 部分だけのシードガチャができます。
 	- **Refiner のシードガチャで当たりを引けたら、Refiner の当たり動画を `LoadWebpVideo` で読み込み、`Refiner` を無効に戻すと、`Upscale` や `FrameInterpolation` を続けて適用できます。**
 
+## Detailer
+
 ## Trim
 
 `Trim(Start|End)Frames` で指定したフレーム数を(先頭|末尾)から切り取ります。
