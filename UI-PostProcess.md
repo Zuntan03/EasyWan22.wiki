@@ -1,7 +1,13 @@
 <!-- UI-後処理.md を英訳して UI-PostProcess.md を更新します。 -->
-<!-- UI-PostProcess.md is an English translation of UI-後処理.md -->
 
-This is post-processing for improving the quality of videos that hit the jackpot during seed gacha afterwards.
+# FAQ
+
+## Post-processing has no effect even when enabled
+
+To enable post-processing, you need to enable each feature such as `Refiner`, `Upscale`, `VideoFrameInterpolation`, etc., while also enabling `PostProcess` which collectively toggles post-processing on/off.
+
+Post-processing includes the following features on the right side of the workflow (in processing order):  
+`Refiner`, `Trim`, `ColorMatch`, `PointMosaic`, `AutoMosaic`, `MaskMosaic`, `ColorCorrect`, `RepeatFade`, `Upscale`, `AddLabel`, `AppendVideo`, `VideoFrameInterpolation`his is post-processing for improving the quality of videos that hit the jackpot during seed gacha afterwards.
 
 **Please note that performing post-processing such as upscaling and frame interpolation during seed gacha is very inefficient.**  
 The samples have post-processing enabled for generation reproduction purposes, so please be careful when using them as reference.
@@ -23,10 +29,49 @@ The refiner enlarges the video while finishing details with `LowNoise`.
 - `LongSide` specifies the size of the enlarged video by the number of pixels on the long side.  
   Use `a * 1.5` or `a * 2.0` to make it 1.5x or 2x larger. You can also specify the pixel count directly like `1280`.
 - `AdditionalSeed` adds this value to the normal seed for refinement.
-	- Load the seed gacha hit from normal video generation with `LoadWebpVideo` in `PostProcessSource`, set `AdditionalSeed` to `increment`, and `Execute (Immediate)` to perform seed gacha for only the Refine part.
-	- **When you hit the jackpot with Refiner's seed gacha, load the Refiner's hit video with `LoadWebpVideo` and disable `Refiner` again to continue applying `Upscale` and `FrameInterpolation`.**
+	- Load the seed gacha hit from normal video generation with `LoadWebpVideo` in `PostProcessSource`, set `AdditionalSeed` to `increment`, and `Execute (Immediate)` to perform Refiner seed gacha.
+	- **When you hit the jackpot with Refiner's seed gacha, load the Refiner's hit video with `LoadWebpVideo` and disable `Refiner` again to continue applying `Detailer`, `Upscale`, and `FrameInterpolation`.**
 
 ## Detailer
+
+Automatically detects faces and other features to enhance them at high resolution with detailed refinement similar to Refiner.
+
+- `Steps` specifies the amount of rewriting.  
+For finishing without changing the image much, specify `1~2`. For changing expressions etc. with region-specific prompts described later, specify `4~`.
+- `LongSide` specifies the maximum long side after enlargement in pixels.  
+Making it larger within the range that doesn't overflow VRAM will result in cleaner finishing.
+- `Timing` allows you to specify whether to apply Detailer before or after `Refiner`.
+	- When applying Detailer before Refiner, Refiner will make the boundary lines of the rewrite area less noticeable.  
+	- When applying Detailer after Refiner, it becomes easier to preserve the results of region-specific prompt instructions.
+- `AdditionalSeed` adds this value to the normal seed for applying Detailer.
+	- Load the seed gacha hit from normal video generation with `LoadWebpVideo` in `PostProcessSource`, set `AdditionalSeed` to `increment`, and `Execute (Immediate)` to perform Detailer seed gacha.
+	- **When you hit the jackpot with Detailer's seed gacha, load the Detailer's hit video with `LoadWebpVideo` and disable `Detailer` again to continue applying `Upscale` and `FrameInterpolation`.**
+- `Upscale` uses upscaler during enlargement when enabled.  
+Recommended to enable unless there are specific problems.
+
+### Detector
+
+Detection methods for body parts and region-specific prompt specification are available.
+
+- `Model` selects YOLO-based detection models.  
+Add detection models under `Model/ultralytics/` to use them after pressing `r` key or reloading.
+- `Threshold` specifies the detection score.  
+Lower values increase detection count, allowing previously undetected items to be detected, but also increase false positives.  
+Conversely, higher values reduce detection count and suppress false positives, but may prevent detection.
+- `TakeTarget` specifies the sorting method for detected parts, and `TakeOrder` allows choosing between ascending or descending order.
+You can sort by area, width and height, vertical or horizontal position, and detection confidence.
+- `TakeStart` and `TakeCount` specify which detected parts (from which number and how many) to apply Detailer to.  
+By setting `TakeCount` to `1` and shifting `TakeStart`, then loading the `Asset.webp` after `Detailer` with `LoadWebpVideo`, you can finish multiple faces one by one.
+- In the prompt input field, you can apply prompts for each detected part separated by `,` commas.  
+Note that commas cannot be used within the prompt content itself.
+
+### Usage Examples
+
+- **For simply improving part quality, set `Steps` to `2` and use `Detailer ⇨ Refiner`.**
+- **For changing appearance like expressions with prompts, set `Steps` to `4` and use `Detailer ⇨ Refiner`.**
+	- Reducing `Refiner` `Steps` from `2` to `1` makes it easier to maintain changes.
+- **For rendering parts at maximum resolution, use `Refiner ⇨ Detailer` with `Steps` set to `2~4`**
+	- Whether boundary lines are noticeable depends on luck, so use `AdditionalSeed`.
 
 ## Trim
 
