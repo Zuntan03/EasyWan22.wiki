@@ -20,11 +20,14 @@ Once mosaic adjustment is finished, enable `PostProcess` and `Save` to save the 
 
 Use `Point Editor` to apply mosaics to green points and prevent mosaics from being applied to red points.
 
-You can add green points with ~Shift+Left Click~ and red points with `Shift+Right Click`.  
+You can add green points with `Shift+Left Click` and red points with `Shift+Right Click`.  
 Adding too many points reduces accuracy, so it's recommended to keep it to around `3-4` points.
 
 You can reset points with `New Canvas` at the bottom.  
 With `PointMosaicGrow`, you can expand the detected range, allowing you to expand the range of easily detectable insertion objects and apply mosaics to hard-to-detect insertion targets.
+
+With `Reverse`, you can apply mosaics from the end of the video.  
+Use this when mosaic targets appear in the latter half of the video with `SwapStartEnd` etc.
 
 There are techniques to point specification, and once you master them, you can efficiently apply mosaics, so please learn through practice.
 
@@ -39,3 +42,5 @@ The mosaic position is fixed within the video, but please use this when `PointMo
 
 Automatically applies mosaics to targets specified in `AutoMosaicTargets`, with `AutoMosaicTakeCount` as the upper limit for detection count.  
 This is the most convenient method when detection works well, but please be careful of flickering.
+
+You can change the detection model with `Detector`, and specify the detection confidence threshold with `Threshold`.
