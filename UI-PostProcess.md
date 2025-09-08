@@ -1,13 +1,5 @@
 <!-- UI-後処理.md を英訳して UI-PostProcess.md を更新します。 -->
-
-# FAQ
-
-## Post-processing has no effect even when enabled
-
-To enable post-processing, you need to enable each feature such as `Refiner`, `Upscale`, `VideoFrameInterpolation`, etc., while also enabling `PostProcess` which collectively toggles post-processing on/off.
-
-Post-processing includes the following features on the right side of the workflow (in processing order):  
-`Refiner`, `Trim`, `ColorMatch`, `PointMosaic`, `AutoMosaic`, `MaskMosaic`, `ColorCorrect`, `RepeatFade`, `Upscale`, `AddLabel`, `AppendVideo`, `VideoFrameInterpolation`his is post-processing for improving the quality of videos that hit the jackpot during seed gacha afterwards.
+This is post-processing for improving the quality of videos that hit the jackpot during seed gacha afterwards.
 
 **Please note that performing post-processing such as upscaling and frame interpolation during seed gacha is very inefficient.**  
 The samples have post-processing enabled for generation reproduction purposes, so please be careful when using them as reference.
@@ -124,7 +116,7 @@ If you want to remove the starting frame of the appended post-processing side, u
 Interpolates between video frames to make them smoother. Recommended for finishing post-processing.  
 Choose from three types: `60FPS`, `60FPS x1.3 Speed`, `30FPS`.
 
-While not normally used, you can also directly specify FPS and frame interpolation multiplier with `InterpolatedFrameRate` and `FrameInterporationMultiplier`.
+While not normally used, you can also directly specify FPS and frame interpolation multiplier with `FrameRate` and `FrameMultiplier` in `VFI-Param`.
 
 # FAQ
 

@@ -116,7 +116,7 @@ VRAM が溢れない範囲で大きくすると、よりきれいに仕上げま
 動画のフレーム間を補間して、滑らかにします。仕上げの後処理として利用推奨です。  
 `60FPS`, `60FPS x1.3 Speed`, `30FPS` の3種類から選んでください。
 
-通常は利用しませんが、`InterpolatedFrameRate` と `FrameInterporationMultiplier` で FPS やフレーム補間の乗数を直接指定することもできます。
+通常は利用しませんが、`VFI-Param` の `FrameRate` と `FrameMultiplier` で FPS やフレーム補間の乗数を直接指定することもできます。
 
 # FAQ
 
