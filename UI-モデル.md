@@ -30,7 +30,6 @@ EasyWan22 標準の `FastMix` モデルとベースモデルを切り替えら�
 - `Lora(1~5)-(High|Low)`, `Lora(1~5)-(High|Low)Strength`
 	- 手動で読み込む LoRA とその強度を設定します。
 	- いわゆるトリガーワードは `PositiveInput` に入力してください。
-	- 
 - `BlocksToSwap`
 	- **VRAM 消費量の話がよくわからない場合は `40` のままにしてください。**  
 	- この値を減らすことでより高速に動画を生成できます。

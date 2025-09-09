@@ -31,7 +31,6 @@ Switch between EasyWan22 standard `FastMix` model and base model.
 - `Lora(1~5)-(High|Low)`, `Lora(1~5)-(High|Low)Strength`
 	- Set manually loaded LoRA and its strength.
 	- Please input so-called trigger words in `PositiveInput`.
-	- 
 - `BlocksToSwap`
 	- **If you don't understand VRAM consumption, keep it at `40`.**  
 	- You can generate videos faster by reducing this value.
